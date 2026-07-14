@@ -1,0 +1,17 @@
+data/
+*.csv
+__pycache__/
+*.pyc
+.env
+venv/
+*.png
+*.jpg
+*.jpeg
+mlruns/
+.vscode/
+"Fraud_Data.csv"
+"IpAddress_to_Country.csv"
+"data/*.csv"
+data/raw/creditcard.csv
+data/processed/cc_features.csv
+data/processed/creditcard_clean.csv
